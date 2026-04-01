@@ -179,4 +179,8 @@ const onSuccess = (type) => {
   </page-container>
 </template>
 
-<style lang="scss" scoped></style>
+<style lang="scss" scoped>
+.el-select {
+  width: 240px;
+}
+</style>

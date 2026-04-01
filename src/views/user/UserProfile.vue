@@ -44,6 +44,7 @@ const submitForm = async () => {
   // 提交修改
   await userUpdateInfoService(form.value)
   // 通知 user 模块，进行数据的更新
+
   getUser()
   // 提示用户
   ElMessage.success('修改成功')
